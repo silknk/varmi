@@ -1,0 +1,7 @@
+.env
+data/*.db*
+data/*.pickle
+__pycache__
+.pytest_cache
+.venv
+tests

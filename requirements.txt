@@ -1,0 +1,5 @@
+python-telegram-bot[job-queue]==22.8
+anthropic==2.20.0
+openai==3.67.0
+pydantic>=2.7,<3
+python-dotenv>=1.0

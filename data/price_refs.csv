@@ -1,0 +1,3 @@
+# Ekibin gerçek kaynaklardan (parçacı fiyat listesi, katalog, kendi görüşmeleriniz) topladığı referans fiyatlar.
+# key: parça numarası (OEM) ya da botun ürettiği "ad:marka|model|parça" anahtarı. Uydurma fiyat girmeyin.
+key,low,high,source

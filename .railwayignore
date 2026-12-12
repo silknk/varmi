@@ -1,0 +1,6 @@
+.env
+data/*.db*
+data/*.pickle
+data/eval_results.jsonl
+__pycache__
+.pytest_cache
