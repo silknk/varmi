@@ -9,7 +9,7 @@ Habibullah Abdullayev · Zeynep Döke · Yunus Bulut · Zilan Turan
 | | |
 |---|---|
 | Canlı bot (jüri demosu) | [t.me/SizdeVarmi_bot?start=demo](https://t.me/SizdeVarmi_bot?start=demo) |
-| Sunum | [sunum/VarMi_Final_Pitch.pdf](sunum/VarMi_Final_Pitch.pdf) · [PPTX](sunum/VarMi_Final_Pitch.pptx) |
+| Sunum | [PDF (Google Drive)](https://drive.google.com/file/d/1uR-wONsqhO3GaX5KokDNkd_1hCQufa5c/view) · [PDF](sunum/VarMi_Final_Pitch.pdf) · [PPTX](sunum/VarMi_Final_Pitch.pptx) |
 | Tanıtım videosu | [demo/VarMi_tanitim.mp4](demo/VarMi_tanitim.mp4) |
 
 **Problem:** Sanayide usta bir parça için tek tek parçacı arıyor ya da kalabalık gruplara yazıyor; araç bekliyor, müşteri kaçıyor.
